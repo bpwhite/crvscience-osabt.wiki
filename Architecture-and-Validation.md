@@ -47,6 +47,7 @@
 - `src/infoevo_core.rs`
 - `src/infoevo_svg.rs`
 - `src/infoevo_tui.rs`
+- `src/json_util.rs`
 - `src/kinetics_cli.rs`
 - `src/kinetics_core.rs`
 - `src/kinetics_gui.rs`
